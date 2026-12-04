@@ -8,7 +8,7 @@ gem "bundler-audit", "~> 0.9", require: false
 gem "minitest", "~> 6.1"
 gem "rake", "~> 13.0"
 gem "rbs", "~> 4.2", require: false
-gem "rubocop", "~> 1.92", require: false
+gem "rubocop", "~> 1.93", require: false
 gem "rubocop-minitest", "~> 0.41", require: false
 gem "rubocop-packaging", "~> 0.6", require: false
 gem "rubocop-performance", "~> 1.27", require: false
