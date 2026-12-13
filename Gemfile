@@ -17,5 +17,5 @@ gem "simplecov", "~> 1.3", require: false
 gem "steep", "~> 2.1", require: false
 
 group :development do
-  gem "lefthook", "~> 2.2", require: false
+  gem "lefthook", "~> 2.3", require: false
 end
